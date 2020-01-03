@@ -9,7 +9,7 @@
     * Modules can be added manually in IntelliJ but AFAIK (?) there is no mechanism for storing dependencies within a separate module (that's part of the IntelliJ project config)
 
 ## GENERAL ISSUES:
-* The plugin must work reliably on all three major platforms: Linux, Windows, MacOS.
+* [The plugin must work reliably on all three major platforms: Linux, Windows, MacOS.](https://github.com/Aalto-LeTech/intellij-plugin/issues/4)
     * However, we may assume reasonably up-to-date OS versions; there is no need to support old legacy systems.
     * A small but trustworthy feature set is far preferred to a large but untrustworthy set.
 * The plugin should eventually be able to support multiple courses but as a first step, it's important and enough to support O1 (while keeping open for extension).
