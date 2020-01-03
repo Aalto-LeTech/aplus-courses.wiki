@@ -1,1 +1,1 @@
-Welcome to the intellij-plugin wiki!
+[Requirements](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Requirements)
