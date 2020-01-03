@@ -16,7 +16,7 @@
 * It's enough to support a single language, English. 
 
 ### MUST-HAVE FEATURES:
-* Plugin easy to download and install into a (separately installed) IntelliJ.
+* [Plugin easy to download and install into a (separately installed) IntelliJ.](https://github.com/Aalto-LeTech/intellij-plugin/issues/3)
 * Automatically set up the O1 project upon installation:
     * the O1Library module (with generic tools required by other modules) should always be installed
     * project config should contain info such as year and a list of downloadable modules (URLs)
