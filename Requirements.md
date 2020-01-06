@@ -62,7 +62,10 @@
     * Trivially create a fresh project with a particular student-solution module in it
 * Push course news into IDE
 * Logging programming process
-* Ebook integration (e.g., access to chapters within IDE; glossary integration; )
+* Ebook integration. E.g.:
+     * "give me everything I need for Chapter X" (modules + relevant assignments)
+     * access to chapters within IDE
+     * glossary integration
 * REPL improvements (e.g., beginner-friendly explanations, Pic literals, program visualization?)
 * Improvements to error messages
 * Piazza integration?
