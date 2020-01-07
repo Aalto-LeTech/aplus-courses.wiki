@@ -1,6 +1,6 @@
 ## Team agile practices
 - daily time is 12:00
-- daily space (on-site: A146 & remote in slack if any member is away)
+- daily space (on-site: A146 & remote in [slack](https://app.slack.com/client/T1ENCAF0F/CSDV9CA31) if any member is away)
 - Sprint duration (3 weeks)
 - other ceremonies (demo/retro/planning)
 - QA (testing)
