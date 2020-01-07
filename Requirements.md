@@ -60,8 +60,9 @@
 * Features that helps teachers, e.g.:
     * Trivially create a fresh project with a particular model-solution module in it
     * Trivially create a fresh project with a particular student-solution module in it
+* Compatibility with LSP plugin + Scala Metals? (https://github.com/gtache/intellij-lsp)
 * Push course news into IDE
-* Logging programming process
+* Logging programming process (key-level data)
 * Ebook integration. E.g.:
      * "give me everything I need for Chapter X" (modules + relevant assignments)
      * access to chapters within IDE
@@ -72,5 +73,8 @@
 * Syntax highlighting for RoboSpeak (DSL used in O1)
 * Improved Scaladoc integration?
 * Debugging assistance
+* Extension to other JetBrains IDEs (e.g., PyCharm)?
+* Integration of Pastebin-type functionality (A+ Code Vault; cf. TMC plugin for NetBeans)
+* Support for code reviews (cf. TMC plugin for NetBeans)
 * Etc. Etc. (I'm sure we can come up with any number of things.)
 
