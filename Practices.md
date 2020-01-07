@@ -16,3 +16,4 @@
 - deployment:
   - test branch - is where the  feature branches are getting merged into (manual on linux) - deploys to the "beta" plugin repo
   - master branch = test branch + all three OS level manual testing & bugs - deploys to the JB plugin repo
+- commenting the code - javadoc? (how much?)
