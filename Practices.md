@@ -13,5 +13,6 @@
 - branching (no straight pushes to master), issue = branch
 - commit messages and issue referencing 
 - issues format, notes but not the issues
-- deployment
-
+- deployment:
+  - test branch - is where the  feature branches are getting merged into (manual on linux) - deploys to the "beta" plugin repo
+  - master branch = test branch + all three OS level manual testing & bugs - deploys to the JB plugin repo
