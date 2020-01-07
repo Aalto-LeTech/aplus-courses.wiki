@@ -1,4 +1,7 @@
 ## Contents
-[Practices](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Practices)
 
-[Requirements](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Requirements)
+* [Meeting minutes](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Meeting-minutes)
+
+* [Requirements](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Requirements)
+
+* [Practices](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Practices)
