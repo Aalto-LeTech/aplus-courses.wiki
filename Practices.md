@@ -6,7 +6,7 @@
 - QA (testing)
  
 ## Team development & testing practices
-- DoD: Juha approved, passes all the tests on TEST ENV, reviewed by at least one (not worked on the feature (optional), automated QA tools accept, documented
+- [DoD](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Definition-of-Done)
 - style checking (automated style checker: probably smth that been used for TMC)
 - testing (what, how, when, where) unit testing, manual testing
 - PR reviews
