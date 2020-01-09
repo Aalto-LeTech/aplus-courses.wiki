@@ -15,7 +15,7 @@
 * does it make sense to have a "wrapper" to tests
 * think of thesis topics before meeting with professor (in late February)
 
-<a name="features">**features:**</a>
+<a name="features"></a>**features:**
 * to show "logged in as XXX" when logged in into A+ course inside the Intellij
 * test results wrappers
 * pair submission
