@@ -18,4 +18,3 @@
 <a name="features"></a>**features:**
 * to show "logged in as XXX" when logged in into A+ course inside the Intellij
 * test results wrappers
-* pair submission
