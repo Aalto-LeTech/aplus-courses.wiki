@@ -1,1 +1,2 @@
+* [2020-01-15 First weekly](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-15-Meeting-minutes)
 * [2020-01-07 Intro meeting](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-07-Meeting-minutes)
