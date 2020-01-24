@@ -33,4 +33,4 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 ```
 * testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/Aalto-LeTech/intellij-plugin/blob/01068703c30ca6ea3d3051663c61cc42728af3c9/src/test/java/fi/aalto/cs/intellij/utils/RequiredPluginsCheckerUtilTest.java) (?)
 * singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
-* notification and logging
+* notification and logging (notify user about the issue and provide some ID (reference) for teachers)
