@@ -1,6 +1,6 @@
 **participated:** Nikolas, Olli, Nikolai
 
-**duration:** 1h
+**duration:** 2h
 
 **topics:**
 * architecture of the plugin: domain model and "core" model classes that are derived from the domain model (?)
