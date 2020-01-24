@@ -14,8 +14,8 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 * logging: 
 ```java
   private final Logger logger = LoggerFactory.getLogger(this.getClass()); VS.
-  private final Logger logger = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class); VS.
-  private final Logger LOGGER = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class);
+  private final static Logger logger = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class); VS.
+  private final static Logger LOGGER = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class);
 ```
 * exception handling (and nulls): don't return `null`, `throw`! talk on [Optionals](https://github.com/Aalto-LeTech/intellij-plugin/pull/51#discussion_r368878888) (?)
 * this `String` is OK (?)
