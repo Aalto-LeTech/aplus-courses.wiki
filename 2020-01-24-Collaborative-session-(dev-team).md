@@ -4,6 +4,7 @@
 
 **topics:**
 * architecture of the plugin: domain model and "core" model classes that are derived from the domain model (?)
+* store/access various application wide objects, such as `currentlyLoadedCourse`
 * comments: javadoc style on class and method levels, simple description of parameters and outputs where is feasible (?)
 * no anonymous entities of IJ's framework - all notifications, actions, activities live in separate classes (?)
 * is the standard way we have functions (?)
@@ -24,7 +25,7 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 * class variable is quite a rare case (if we don't do Swing :stuck_out_tongue:)(?)
 * Gradle's `check` before push (or even commit)(?)
 * shorter (how short) methods (?)
-* use of external frameworks (IJ, Spring, Apache commons, Mockito)(?)
+* **use of external frameworks (IJ, Spring, Apache commons, Mockito)** (?)
 * test assertions approach for test cases with multiple asserts (?)
 ```java
   assertEquals("A+", notification.getGroupId()); VS.
@@ -32,4 +33,3 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 ```
 * testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/JetBrains/intellij-community/blob/7862cef1afd5f574d3f6e4a4b1d6bf372c1a71f0/platform/testFramework/src/com/intellij/testFramework/fixtures/BasePlatformTestCase.java) (?)
 * singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
-
