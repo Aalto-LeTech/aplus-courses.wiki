@@ -1,6 +1,6 @@
-participated: Nikolas, Arto, Juha, Olli, Otto, Nikolai
+**participated:** Nikolas, Arto, Juha, Olli, Otto, Nikolai
 
-duration: 1.5h
+**duration: 1.5h**
 
 **notes:**
 * it is curious if we can import O1 modules as "courses" (like the EduTools do)
