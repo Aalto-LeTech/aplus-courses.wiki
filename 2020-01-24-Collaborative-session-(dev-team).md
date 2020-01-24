@@ -1,0 +1,35 @@
+**participated:** Nikolas, Olli, Nikolai
+
+**duration:** 1h
+
+**topics:**
+* architecture of the plugin: domain model and "core" model classes that are derived from the domain model (?)
+* comments: javadoc style on class and method levels, simple description of parameters and outputs where is feasible (?)
+* no anonymous entities of IJ's framework - all notifications, actions, activities live in separate classes (?)
+* is the standard way we have functions (?)
+```java
+returnType thisIsOurFunction(InputType inputType){ ... } 
+``` 
+* logging: 
+```java
+  private final Logger logger = LoggerFactory.getLogger(this.getClass()); VS.
+  private final Logger logger = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class); VS.
+  private final Logger LOGGER = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class);
+```
+* exception handling (and nulls): don't return `null`, `throw`! (?)
+* this `String` is OK (?)
+```java
+ PluginManagerConfigurable.shutdownOrRestartApp("Plugins required for A+ course are now installed.");
+```
+* class variable is quite a rare case (if we don't do Swing :stuck_out_tongue:)(?)
+* Gradle's `check` before push (or even commit)(?)
+* shorter (how short) methods (?)
+* use of external frameworks (IJ, Spring, Apache commons, Mockito)(?)
+* test assertions approach for test cases with multiple asserts (?)
+```java
+  assertEquals("A+", notification.getGroupId()); VS.
+  assertEquals("the notification group is right","A+", notification.getGroupId());
+```
+* testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/JetBrains/intellij-community/blob/7862cef1afd5f574d3f6e4a4b1d6bf372c1a71f0/platform/testFramework/src/com/intellij/testFramework/fixtures/BasePlatformTestCase.java) (?)
+* singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
+
