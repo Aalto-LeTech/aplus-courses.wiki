@@ -31,5 +31,5 @@ returnType thisIsOurFunction(InputType inputType){ ... }
   assertEquals("A+", notification.getGroupId()); VS.
   assertEquals("the notification group is right","A+", notification.getGroupId());
 ```
-* testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/JetBrains/intellij-community/blob/7862cef1afd5f574d3f6e4a4b1d6bf372c1a71f0/platform/testFramework/src/com/intellij/testFramework/fixtures/BasePlatformTestCase.java) (?)
+* testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/Aalto-LeTech/intellij-plugin/blob/01068703c30ca6ea3d3051663c61cc42728af3c9/src/test/java/fi/aalto/cs/intellij/utils/RequiredPluginsCheckerUtilTest.java) (?)
 * singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
