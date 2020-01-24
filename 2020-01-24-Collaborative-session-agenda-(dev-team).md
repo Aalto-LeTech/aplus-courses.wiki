@@ -17,7 +17,7 @@ returnType thisIsOurFunction(InputType inputType){ ... }
   private final Logger logger = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class); VS.
   private final Logger LOGGER = LoggerFactory.getLogger(RequiredPluginsCheckerActivity.class);
 ```
-* exception handling (and nulls): don't return `null`, `throw`! (?)
+* exception handling (and nulls): don't return `null`, `throw`! talk on [Optionals](https://github.com/Aalto-LeTech/intellij-plugin/pull/51#discussion_r368878888) (?)
 * this `String` is OK (?)
 ```java
  PluginManagerConfigurable.shutdownOrRestartApp("Plugins required for A+ course are now installed.");
