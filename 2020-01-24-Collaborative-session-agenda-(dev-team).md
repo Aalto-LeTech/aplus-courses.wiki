@@ -5,7 +5,7 @@
 **topics:**
 * architecture of the plugin: domain model and "core" model classes that are derived from the domain model (?)
 * store/access various application wide objects, such as `currentlyLoadedCourse`
-* comments: javadoc style on class and method levels, simple description of parameters and outputs where is feasible (?)
+* comments: javadoc style on class and method levels, simple description of parameters and outputs where is feasible, commenting tests (?)
 * no anonymous entities of IJ's framework - all notifications, actions, activities live in separate classes (?)
 * is the standard way we have functions (?)
 ```java
