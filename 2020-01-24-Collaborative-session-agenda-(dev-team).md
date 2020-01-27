@@ -56,7 +56,7 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 * testing approaches (`@FunctionalInterface`) and [IJ's test framework](https://github.com/Aalto-LeTech/intellij-plugin/blob/01068703c30ca6ea3d3051663c61cc42728af3c9/src/test/java/fi/aalto/cs/intellij/utils/RequiredPluginsCheckerUtilTest.java) (?)
 
 **two types of tests for now:**
-* **unit tests blablablaTest.javalogger.error only for bugs, not invalid user data**
+* **unit tests blablablaTest.java**
 * **"framework" test blablablaFTest.java (kinda integration tests, where testing the integration with IJ platform**
 
 * singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
