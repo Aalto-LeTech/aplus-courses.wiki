@@ -6,11 +6,17 @@
 * architecture of the plugin: domain model and "core" model classes that are derived from the domain model (?)
 * store/access various application wide objects, such as `currentlyLoadedCourse`
 * comments: javadoc style on class and method levels, simple description of parameters and outputs where is feasible, commenting tests (?)
+
+**AHHA, we do so**
 * no anonymous entities of IJ's framework - all notifications, actions, activities live in separate classes (?)
+
+**AGREED**
 * is the standard way we have functions (?)
 ```java
 returnType thisIsOurFunction(InputType inputType){ ... } 
 ``` 
+
+**AGREED**
 * logging: 
 ```java
   private final Logger logger = LoggerFactory.getLogger(this.getClass()); VS.
@@ -47,7 +53,6 @@ returnType thisIsOurFunction(InputType inputType){ ... }
 
 **two types of tests for now:
 * unit tests blablablaTest.java
-* "framework" test blablablaFTest.java (kinda integration tests, where testing the integration with IJ platform
-**
+* "framework" test blablablaFTest.java (kinda integration tests, where testing the integration with IJ platform**
 * singletons/initialization (incl. lazy) etc. do we use this, why, what are the existing alternatives (?)
 * notification and logging (notify user about the issue and provide some ID (reference) for teachers)
