@@ -17,10 +17,10 @@
 
 ### MUST-HAVE FEATURES:
 * [Plugin easy to download and install into a (separately installed) IntelliJ.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/2)
-* Automatically set up the O1 project upon installation:
+* [Automatically set up the O1 project upon installation:](https://github.com/Aalto-LeTech/intellij-plugin/milestone/4)
     * the O1Library module (with generic tools required by other modules) should always be installed
     * project config should contain info such as year and a list of downloadable modules (URLs)
-* Student can fetch a predefined O1 module to add it to the O1 project
+* [Student can fetch a predefined O1 module to add it to the O1 project](https://github.com/Aalto-LeTech/intellij-plugin/milestone/5)
     * the module (as a zip file?) is downloaded from a URL in A+; cf. the current Eclipse files such as https://grader.cs.hut.fi/static/O1_2019/projects/given/GoodStuff/GoodStuff.zip
     * additional module config is required and should be automatic: Scala SDK dependency, dependency from the module to O1Library (and probably also: dependency from the O1 project to the new submodule), possibly other things as well
 * Can launch the Scala REPL so that the classpath contains a specific module within the O1 project (but not the others) and that module's dependencies. Three possible UIs:	
