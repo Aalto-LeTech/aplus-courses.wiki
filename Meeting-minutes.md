@@ -1,3 +1,4 @@
+* [2020-02-05 First Demo + Scrum Ceremonies](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-02-05-Demo-(and-other-Scrum-stuff-day))
 * [2020-01-24 Collaborative session (devs)](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-24-Collaborative-session-agenda-(dev-team))
 * [2020-01-22 Weekly #2](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-22-Weekly-%232)
 * [2020-01-15 First weekly](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-15-Meeting-minutes)
