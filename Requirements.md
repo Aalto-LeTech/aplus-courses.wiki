@@ -23,7 +23,7 @@
 * [Student can fetch a predefined O1 module to add it to the O1 project](https://github.com/Aalto-LeTech/intellij-plugin/milestone/5)
     * the module (as a zip file?) is downloaded from a URL in A+; cf. the current Eclipse files such as https://grader.cs.hut.fi/static/O1_2019/projects/given/GoodStuff/GoodStuff.zip
     * additional module config is required and should be automatic: Scala SDK dependency, dependency from the module to O1Library (and probably also: dependency from the O1 project to the new submodule), possibly other things as well
-* Can launch the Scala REPL so that the classpath contains a specific module within the O1 project (but not the others) and that module's dependencies. Three possible UIs:	
+* [Can launch the Scala REPL so that the classpath contains a specific module within the O1 project (but not the others) and that module's dependencies](https://github.com/Aalto-LeTech/intellij-plugin/milestone/7). Three possible UIs:	
     1. The plugin always prompts the student to select the module where the REPL runs. (This is what the Scala IDE plugin for Eclipse does but IntelliJ's Scala plugin does not.)
     1. The plugin runs the REPL in whichever module is currently open for editing or otherwise selected within IntelliJ.
     1. A combination of i and ii. 
