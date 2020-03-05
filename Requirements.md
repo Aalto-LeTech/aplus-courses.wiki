@@ -53,6 +53,7 @@
     * message pops up when about to spend a submission
     * another message for when remaining submissions are low
     * still another message for the final submission
+* Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 
 ### IDEAS THAT HAVE LOWER PRIORITY (FOR NOW)
 * UI customizations (e.g., hide irrelevant menus) 
