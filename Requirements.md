@@ -38,16 +38,19 @@
 * [Auto-update the plugin itself (or notify of available update).](https://github.com/Aalto-LeTech/intellij-plugin/milestone/11)
 * [The plugin checks that its own version is compatible with the O1 project that is open in IntelliJ (and warns if not?)](https://github.com/Aalto-LeTech/intellij-plugin/milestone/10)
 
-### HIGHLY DESIRABLE FEATURE: SUBMISSIONS FROM THE IDE
-* Student can login in A+ and submit their assignments and see the feedback via the IDE.
-* Assignments are associated with modules; the student can view the assignment list for each module.
-    * Ideally, the points received for each assignment should also be visible.
-* Student login info is saved by the plugin (or other arrangement so that it does not need to be re-entered).
-* Support pair submissions
+### DESIRABLE FEATURES
+* Minor feature: REPL improvements
+    * Display a course-specific message at the top of the REPL when the REPL launches.
+    * Auto-import in the REPL: run import o1._ and optional module-specific import commands upon REPL launch.
+        * This should be easy to implement with one of Scala REPL's command-line args.
+* Major feature: Submissions from the IDE
+    * Student can login in A+ and submit their assignments and see the feedback via the IDE.
+    * Assignments are associated with modules; the student can view the assignment list for each module.
+        * Ideally, the points received for each assignment should also be visible.
+    * Student login info is saved by the plugin (or other arrangement so that it does not need to be re-entered).
+    * Support pair submissions
 
 ### NICE-TO-HAVE FEATURES:
-* Auto-import in the REPL: run import o1._ and optional module-specific import commands upon REPL launch.
-    * This should be easy to implement with one of Scala REPL's command-line args.
 * Single-click installation of IntelliJ IDEA, the Scala plugin, and the A+ plugin
 * Support custom messages (with "don't show this again") when making submissions:
     * message pops up when about to spend a submission
