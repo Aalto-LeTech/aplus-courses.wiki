@@ -6,7 +6,7 @@
 * In Eclipse, we've had one O1 **workspace** containing many **projects** (i.e., programs). Students gradually add more projects to the workspace as the course progresses.
     * In Eclipse, students currently import the projects manually; the required config (e.g., dependencies to other modules) comes packaged as XML with the project files.
 * In IntelliJ, we'll have one O1 **project** containing many **modules** (i.e., programs). Students will gradually add more modules to the O1 project as the course progresses.
-    * Modules can be added manually in IntelliJ but AFAIK (?) there is no mechanism for storing dependencies within a separate module (that's part of the IntelliJ project config)
+    * Modules can be added manually in IntelliJ but importing a module and its dependencies has several steps and is error prone. It should not be done manually (by beginners especially). 
 
 ## GENERAL ISSUES:
 * [The plugin must work reliably on all three major platforms: Linux, Windows, MacOS.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/1)
@@ -56,9 +56,9 @@
     * message pops up when about to spend a submission
     * another message for when remaining submissions are low
     * still another message for the final submission
-* Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 
 ### IDEAS THAT HAVE LOWER PRIORITY (FOR NOW)
+* Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 * **ChatBot**
 * UI customizations (e.g., hide irrelevant menus) 
 * Support for multiple courses
