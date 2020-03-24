@@ -49,6 +49,7 @@
         * Ideally, the points received for each assignment should also be visible.
     * Student login info is saved by the plugin (or other arrangement so that it does not need to be re-entered).
     * Support pair submissions
+* (Not a "feature" but something that needs to be done:) Explore IJ's forthcoming support for Scala 3.0. Identify what needs to be done in order to make the A+ Courses plugin Scala 3.0 compatible for Fall 2021.
 
 ### NICE-TO-HAVE FEATURES:
 * Single-click installation of IntelliJ IDEA, the Scala plugin, and the A+ plugin
