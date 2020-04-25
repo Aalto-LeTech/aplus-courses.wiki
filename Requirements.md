@@ -61,7 +61,7 @@
 ### IDEAS THAT HAVE LOWER PRIORITY (FOR NOW)
 * Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 * **ChatBot**
-* UI customizations (e.g., hide irrelevant menus) 
+* Minor UI customizations (e.g., hide irrelevant menus, Ant tab on the right) 
 * Support for multiple courses
 * Features that helps teachers, e.g.:
     * Trivially create a fresh project with a particular model-solution module in it
