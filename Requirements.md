@@ -43,7 +43,7 @@
     * Display a course-specific message at the top of the REPL when the REPL launches.
     * Auto-import in the REPL: run import o1._ and optional module-specific import commands upon REPL launch.
         * This should be easy to implement with one of Scala REPL's command-line args.
-* Major feature: Submissions from the IDE
+* Major feature: [Submissions from the IDE](https://github.com/Aalto-LeTech/intellij-plugin/milestone/13)
     * Student can login in A+ and submit their assignments and see the feedback via the IDE.
     * Assignments are associated with modules; the student can view the assignment list for each module.
         * Ideally, the points received for each assignment should also be visible.
