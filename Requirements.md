@@ -73,7 +73,11 @@
      * "give me everything I need for Chapter X" (modules + relevant assignments)
      * access to chapters within IDE
      * glossary integration
-* REPL improvements (e.g., beginner-friendly explanations, Pic literals, program visualization?)
+* REPL improvements. E.g.:
+     * warning when module files modified and reload needed)
+     * beginner-friendly explanations
+     * Pic literals
+     * program visualization?
 * Improvements to error messages
 * Piazza integration?
 * Syntax highlighting for RoboSpeak (DSL used in O1)
