@@ -35,8 +35,8 @@
 * [Student can download updated version of module (e.g., if course staff fixes something).](https://github.com/Aalto-LeTech/intellij-plugin/milestone/9)
     * Ideally, this would work for all unchanged files within the student's copy
     * Ideally, student would be pushed a notification when an update is available.
-* [Auto-update the plugin itself (or notify of available update).](https://github.com/Aalto-LeTech/intellij-plugin/milestone/11)
-* [The plugin checks that its own version is compatible with the O1 project that is open in IntelliJ (and warns if not?)](https://github.com/Aalto-LeTech/intellij-plugin/milestone/10)
+* Auto-update the plugin itself (or notify of available update).
+* The plugin checks that its own version is compatible with the O1 project that is open in IntelliJ (and warns if not?)
 
 ### DESIRABLE FEATURES
 * Minor feature: [REPL further improvements](https://github.com/Aalto-LeTech/intellij-plugin/milestone/15)
