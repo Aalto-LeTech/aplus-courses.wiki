@@ -66,7 +66,11 @@
 * Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 * **ChatBot**
 * Remind students to run their code before submitting?
-* Minor UI customizations (e.g., hide irrelevant menus; Ant tab on the right; Open (HTML) in Default Browser could take fewer clicks) 
+* Minor UI customizations, e.g.:
+    * add "run previous" (Ctrl+Shift+F10) in the Run menu
+    * remove Ant tab on the right
+    * Open (HTML) in Default Browser could take fewer clicks
+    * hide irrelevant menus?
 * Support for multiple courses
 * Features that helps teachers, e.g.:
     * Trivially create a fresh project with a particular model-solution module in it
