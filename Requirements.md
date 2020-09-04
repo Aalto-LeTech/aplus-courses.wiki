@@ -98,4 +98,5 @@
 * Support for code reviews (cf. TMC plugin for NetBeans)
 * Etc. Etc. (I'm sure we can come up with any number of things.)
 * [Some more ideas](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-07-Meeting-minutes#features)
+* if you have an idea, please add it to the unofficial [idea board](https://github.com/Aalto-LeTech/intellij-plugin/wiki/idea-board) for triage
 
