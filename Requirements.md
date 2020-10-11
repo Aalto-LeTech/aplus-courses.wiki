@@ -63,6 +63,7 @@
     * Perhaps instead: zip a module as a *project* that contains only that module and its dependencies
 
 ### IDEAS THAT HAVE LOWER PRIORITY (FOR NOW)
+* Improved module updates: safer updating without destroying students' work and/or possibility to mark an update as "minor" so that people who have modified their copy of the module do not get an update notification 
 * Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
 * **ChatBot**
 * Remind students to run their code before submitting?
