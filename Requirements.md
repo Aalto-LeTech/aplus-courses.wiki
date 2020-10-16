@@ -73,6 +73,7 @@
     * Open (HTML) in Default Browser could take fewer clicks
     * hide irrelevant menus?
 * Support for multiple courses
+* New style warnings, customizable by course
 * Features that helps teachers, e.g.:
     * Trivially create a fresh project with a particular model-solution module in it
     * Trivially create a fresh project with a particular student-solution module in it
