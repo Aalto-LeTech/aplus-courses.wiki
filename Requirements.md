@@ -102,3 +102,6 @@
 * [Some more ideas](https://github.com/Aalto-LeTech/intellij-plugin/wiki/2020-01-07-Meeting-minutes#features)
 * if you have an idea, please add it to the unofficial [idea board](https://github.com/Aalto-LeTech/intellij-plugin/wiki/idea-board) for triage
 
+### FUTURE STUFF
+
+https://docs.google.com/document/d/1aUvnXcTgRq7u8sMKq2XngpJFFjglUyPsOE2edwqyhH0/edit
