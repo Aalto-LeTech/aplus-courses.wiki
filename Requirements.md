@@ -110,9 +110,9 @@ The priority of each item — as suggested by JS — is marked as follows:
         * Copy onto skeleton module? Is this viable in practice?
 * ☀☀☀ Push course news into IJ.
 * ☀☀ Brainstorm how we might integrate with Piazza / some other discussion forum
-* ☀☀ Brainstorm how we might support peer reviews of student code.
+* ☀ Brainstorm how we might support peer reviews of student code.
     * Cf. what the TMC plugin for NetBeans does.
-* ☀☀ Consider: Zip a module as a *project* that contains only that module and its dependencies?
+* ☀ Consider: Zip a module as a *project* that contains only that module and its dependencies?
     * Would this help assistants' work on grading? 
     * Perhaps not needed if some of the other ideas in this list are implemented instead.
 * Brainstorm how we might support remote pair-programming as a teaching/learning method.
@@ -144,7 +144,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 * ☀☀☀ New code style warnings. 
     * E.g., “don’t use `Option.get`”, “don’t omit `this`”, etc.
     * Customizable by course at least. And perhaps also by module!
-* ☀☀ Single-click installation of IntelliJ IDEA, the Scala plugin, and the A+ plugin
+* ☀ Single-click installation of IntelliJ IDEA, the Scala plugin, and the A+ plugin
 * Beginner-friendlier debugger. (Need to brainstorm what this might mean.)
 * Improvements to error messages
 * Could the plugin help students learn testing and/or version control? (E.g. in the studio courses.)
