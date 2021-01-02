@@ -28,7 +28,7 @@
 
 ## IDEAS FOR 2021 GROUPED THEMATICALLY
 
-Juha’s suggestion for priority marked for each item:
+The priority of each item — as suggested by JS — is marked as follows:
  
 ☀☀☀☀☀ = mission-critical; ☀☀☀☀ = let’s go for this (if possible); ☀☀☀ = very nice to have; ☀☀ = nice to have; ☀ = maybe if there’s time; "" = just an idea at this point.
 
@@ -38,7 +38,7 @@ Juha’s suggestion for priority marked for each item:
 * ☀☀☀☀ List pros/cons of year-based version numbers; make decision. 
 * ☀☀☀☀☀ Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?
 * ☀☀☀☀☀ Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.
-* ☀☀☀☀ Check whether everything works with Scala 3 (once possible).
+* ☀☀☀☀(☀) Check whether everything works with Scala 3 (once possible).
     * (This is important to do in any case, but especially if O1 switches to Scala 3 already in 2021.)
 * ☀☀☀☀ Document the plugin’s behavior in cases where plugin version incompatible with course config and/or IntelliJ version. What improvements are needed/realistic?
 
