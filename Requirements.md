@@ -15,7 +15,7 @@
 * Things to bear in mind for the future:
     * Keep an eye on Scala Metals. Consider whether we want to extend beyond IntelliJ at some point. 
         * Design decisions that help isolate IDE-independent features should be considered. (But not taken if they have an excessive short-term cost! Our primary focus is very much IJ, and support for other platforms may never happen.)
-    * Let’s not completely forget about possible Python support in the distant future as a possibility.
+    * Let’s not completely forget about Python support in the distant future as a possibility.
         * In practice, this can only happen if the teachers of Python courses become interested enough to take steps. (I.e., spend both time and money.)
 
 
@@ -36,7 +36,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Multi-Course Support
 
-* ☀☀☀☀☀ Allow courses other than O1 to use the plugin.
+* ☀☀☀☀☀ Enable courses other than O1 to use the plugin.
 
 
 ### Versioning, Documentation, and Maintenance
