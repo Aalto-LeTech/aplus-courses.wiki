@@ -1,8 +1,9 @@
 
 
-## MAIN GOAL:
-* Smooth educational experience for students: they can focus on course content without distraction.
-* Especially: beginners can focus on the basics of programming without having to spend time or get stressed out about other things like IDE configuration at this early stage of their studies, or how to select and send files for auto-grading, etc.
+## PROJECT GOALS:
+* Primary goal: Smooth educational experience for students: they can focus on course content without distraction.
+    * Especially: beginners can focus on the basics of programming without having to spend time or get stressed out about other things like IDE configuration at this early stage of their studies, or how to select and send files for auto-grading, etc.
+* Beyond that primary goal, we can looking to otherwise improve the learning of programming by adding pedagogically motivated features etc.
 
 
 
