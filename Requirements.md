@@ -33,6 +33,11 @@ The priority of each item — as suggested by JS — is marked as follows:
 ☀☀☀☀☀ = mission-critical; ☀☀☀☀ = let’s go for this (if possible); ☀☀☀ = very nice to have; ☀☀ = nice to have; ☀ = maybe if there’s time; "" = just an idea at this point.
 
 
+### Multi-Course Support
+
+* ☀☀☀☀☀ Allow courses other than O1 to use the plugin.
+
+
 ### Versioning, Documentation, and Maintenance
 
 * ☀☀☀☀ List pros/cons of year-based version numbers; make decision. 
@@ -50,7 +55,6 @@ The priority of each item — as suggested by JS — is marked as follows:
 * ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly.
 * ☀☀☀ Remove O1-specific hacks to the extent possible.
 * ☀☀☀ Experiment with Kotlin/Scala as an implementation language.
-
 
 ### Improvements to Basic Functionality
 
