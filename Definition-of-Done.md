@@ -5,3 +5,4 @@ The task (issue) is considered as done if the following requirements are met:
 * automated QA tools are silent (apart from Sonar's false positives)
 * code is documented to an "as long as the reviewer understands" level
 * features eligible for manual testing are [described](https://github.com/Aalto-LeTech/intellij-plugin/blob/test/TESTING.md)
+* and the corresponding part is tested manually (described earlier)
