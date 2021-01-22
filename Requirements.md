@@ -51,7 +51,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Code Quality
 
-* ☀☀☀☀ Consider whether splitting the plugin makes sense 
+* ☀☀☀☀ Consider whether splitting the plugin makes sense #484
     * e.g., A+ interaction vs. REPL vs. something else?
 * ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly.
 * ☀☀☀ Remove O1-specific hacks to the extent possible.
