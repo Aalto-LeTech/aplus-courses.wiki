@@ -41,7 +41,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Versioning, Documentation, and Maintenance
 
-* ☀☀☀☀ List pros/cons of year-based version numbers; make decision. #426
+* ☀☀☀☀ List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426)
 * ☀☀☀☀☀ Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?
 * ☀☀☀☀☀ Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.
 * ☀☀☀☀(☀) Check whether everything works with Scala 3 (once possible).
@@ -51,7 +51,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Code Quality
 
-* ☀☀☀☀ Consider whether splitting the plugin makes sense #484
+* ☀☀☀☀ Consider whether splitting the plugin makes sense [#484](https://github.com/Aalto-LeTech/intellij-plugin/issues/484)
     * e.g., A+ interaction vs. REPL vs. something else?
 * ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly.
 * ☀☀☀ Remove O1-specific hacks to the extent possible.
@@ -77,13 +77,13 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### UI Tweaks
 
-* ☀☀ Add context menu on assignments (with “Submit”, at least)
+* ☀☀ Add context menu on assignments (with “Submit”, at least) [#248](https://github.com/Aalto-LeTech/intellij-plugin/issues/248) ✅
 * ☀☀ In A+ menu, add an option to show/hide the A+ Courses tool window?
     * Yes, this essentially duplicates *View → Tool Windows → A+ Courses*.
-* ☀☀ Replace "Nothing to show" (which shows up for a while during loading) with something more informative.
-* ☀☀ If a module is externally deleted, the Modules panel now shows "Error". Should show a clearer message.
+* ☀☀ Replace "Nothing to show" (which shows up for a while during loading) with something more informative. [#273](https://github.com/Aalto-LeTech/intellij-plugin/issues/273) ✅
+* ☀☀ If a module is externally deleted, the Modules panel now shows "Error". Should show a clearer message. [#402](https://github.com/Aalto-LeTech/intellij-plugin/issues/402)
 * ☀☀ Unfold assignments list by default? (when initially loaded)
-* ☀☀ Add context menu on submissions (for viewing feedback? refreshing?)
+* ☀☀ Add context menu on submissions (for viewing feedback? refreshing?) [#248](https://github.com/Aalto-LeTech/intellij-plugin/issues/248) ✅
 * ☀☀ Add "run previous" (Ctrl+Shift+F10) in the Run menu.
 * ☀☀ Open (HTML) in Default Browser could take fewer clicks. 
     * Tweak menu for HTML files? 
@@ -96,7 +96,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 (This is a major new feature. It would be great to have; however, it is unclear at this point how complicated its implementation would be.)
 
-* ☀☀☀☀ Enable support for "tutorial-like" activities within the IDE:
+* ☀☀☀☀ Enable support for "tutorial-like" activities within the IDE: [#501](https://github.com/Aalto-LeTech/intellij-plugin/issues/501)
     * The assignment has a goal (e.g., "find the file and line of code where X is defined", "try method X in the REPL", "try method X in the REPL on various inputs and then answer this multiple-choice question about it", "start the debugger and step until line X", etc. etc.)
         * The goal can be IDE-related and/or programming-content-related.
     * While the assignment is "active", the plugin tracks whether the student has completed it. Once they have, the student automatically scores points in A+. 
