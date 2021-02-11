@@ -2,4 +2,4 @@
 
 * [Glossary](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Glossary)
 
-* [Idea board](https://github.com/Aalto-LeTech/intellij-plugin/wiki/idea-board)
+* [Idea Board](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Idea-Board)
