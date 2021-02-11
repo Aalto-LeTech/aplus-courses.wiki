@@ -1,0 +1,1 @@
+A list of things to keep in mind while starting a course in A+
