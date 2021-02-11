@@ -40,4 +40,8 @@
 
 ## Things to remember when starting a course
 
-- lives [here](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Starting-a-course)
+- the list lives [here](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Starting-a-course)
+
+## On-boarding/resignation checklist
+
+- the list lives [here](https://github.com/Aalto-LeTech/intellij-plugin/wiki/Resignation)
