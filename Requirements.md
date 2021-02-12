@@ -112,9 +112,9 @@ The priority of each item — as suggested by JS — is marked as follows:
         * Note that this means taking the given skeleton module and copying the student’s code onto it!
         * The teacher should be able to specify which student’s solution they want.
           In an ideal world, this could be done via a shareable URL.
-    * ☀☀☀ Trivially fetch student’s code from Code Vault into a new module.
+    * ☀☀☀ Trivially fetch student’s code from Code Vault into a new module. [#536](https://github.com/Aalto-LeTech/intellij-plugin/issues/536)
         * Copy onto skeleton module? Is this viable in practice?
-* ☀☀☀ Push course news into IJ.
+* ☀☀☀ Push course news into IJ. [#537](https://github.com/Aalto-LeTech/intellij-plugin/issues/537)
 * ☀☀ Brainstorm how we might integrate with Piazza / some other discussion forum
 * ☀ Brainstorm how we might support peer reviews of student code.
     * Cf. what the TMC plugin for NetBeans does.
