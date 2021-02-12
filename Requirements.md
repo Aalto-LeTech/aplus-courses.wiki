@@ -142,7 +142,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 * ☀☀☀ Links to chapters/assignments from the IDE.
 * ☀☀☀ Links from keywords and library methods (and error messages?) to the ebook sections that explain them?
 * “Give me all the modules I need for Week W (or Chapter C)”
-* (☀☀☀☀ If displaying ebook pages within IJ ever looks realistic, brainstorm what we can do with that. We’d need a fully functioning browser in the IDE, though. Or the IDE in a a fully functioning browser.)
+* (☀☀☀☀ If displaying ebook pages within IJ ever looks realistic, brainstorm what we can do with that. We’d need a fully functioning browser in the IDE, though. Or the IDE in a fully functioning browser.)
 
 
 ### Miscellaneous ideas that didn’t end up in the other lists
