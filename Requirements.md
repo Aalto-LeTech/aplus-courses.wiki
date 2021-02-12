@@ -42,8 +42,8 @@ The priority of each item — as suggested by JS — is marked as follows:
 ### [Versioning, Documentation, and Maintenance](https://github.com/Aalto-LeTech/intellij-plugin/milestone/22)
 
 * ☀☀☀☀ ~~List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426)~~
-* ☀☀☀☀☀ Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?
-* ☀☀☀☀☀ Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.
+* ☀☀☀☀☀ [Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?](https://github.com/Aalto-LeTech/intellij-plugin/issues/529)
+* ☀☀☀☀☀ [Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.](https://github.com/Aalto-LeTech/intellij-plugin/issues/530)
 * ☀☀☀☀(☀) Check whether everything works with Scala 3 (once possible).
     * (This is important to do in any case, but especially if O1 switches to Scala 3 already in 2021.)
 * ☀☀☀☀ Document the plugin’s behavior in cases where plugin version incompatible with course config and/or IntelliJ version. What improvements are needed/realistic?
