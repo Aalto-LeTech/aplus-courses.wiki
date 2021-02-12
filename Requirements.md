@@ -9,8 +9,8 @@
 
 ## GENERAL CONSIDERATIONS:
 * [The plugin must work reliably on all three major platforms: Linux, Windows, MacOS.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/1)
-    * However, we may assume reasonably up-to-date OS versions; there is no need to support old legacy systems.
-    * A smaller but trustworthy feature set is far preferred to a larger but untrustworthy set.
+    * However, [we may assume reasonably up-to-date OS versions](https://github.com/Aalto-LeTech/intellij-plugin/issues/427#issuecomment-775116603); there is no need to support old legacy systems.
+    * _A smaller but trustworthy feature set is far preferred to a larger but untrustworthy set._
 * It's enough to support a single plugin UI language, English.
 * Things to bear in mind for the future:
     * Keep an eye on Scala Metals. Consider whether we want to extend beyond IntelliJ at some point. 
