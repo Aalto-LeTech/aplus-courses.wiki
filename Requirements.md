@@ -41,7 +41,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Versioning, Documentation, and Maintenance
 
-* ☀☀☀☀ List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426)
+* ☀☀☀☀ ~~List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426)~~
 * ☀☀☀☀☀ Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?
 * ☀☀☀☀☀ Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.
 * ☀☀☀☀(☀) Check whether everything works with Scala 3 (once possible).
