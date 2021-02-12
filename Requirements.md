@@ -53,7 +53,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 * ☀☀☀☀ Consider whether splitting the plugin makes sense [#484](https://github.com/Aalto-LeTech/intellij-plugin/issues/484)
     * e.g., A+ interaction vs. REPL vs. something else?
-* ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly.[#531](https://github.com/Aalto-LeTech/intellij-plugin/issues/531)
+* ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly. [#531](https://github.com/Aalto-LeTech/intellij-plugin/issues/531)
 * ☀☀☀ Remove O1-specific hacks to the extent possible.
 * ☀☀☀ [Experiment with Kotlin/Scala as an implementation language.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/21)
 
