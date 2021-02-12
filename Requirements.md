@@ -36,7 +36,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Multi-Course Support
 
-* ☀☀☀☀☀ [Enable courses other than O1 to use the plugin.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/18)
+* ☀☀☀☀☀ [~~Enable courses other than O1 to use the plugin.~~](https://github.com/Aalto-LeTech/intellij-plugin/milestone/18)
 
 
 ### [Versioning, Documentation, and Maintenance](https://github.com/Aalto-LeTech/intellij-plugin/milestone/22)
