@@ -59,7 +59,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Improvements to Basic Functionality
 
-* ☀☀☀ Improved module updates: safer updating without destroying students' work and/or possibility to mark an update as "minor" so that people who have modified their copy of the module do not get an update notification
+* ☀☀☀ Improved module updates: safer updating without destroying students' work and/or possibility to mark an update as "minor" so that people who have modified their copy of the module do not get an update notification [#534](https://github.com/Aalto-LeTech/intellij-plugin/issues/534)
 * ☀☀☀ Support (teacher-customizable) messages when making submissions. E.g., 
     * message pops up when first about to spend a submission;
     * another message for when remaining submissions are low; and
