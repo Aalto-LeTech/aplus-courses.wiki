@@ -36,7 +36,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Multi-Course Support
 
-* ☀☀☀☀☀ Enable courses other than O1 to use the plugin.
+* ☀☀☀☀☀ [Enable courses other than O1 to use the plugin.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/18)
 
 
 ### Versioning, Documentation, and Maintenance
@@ -55,7 +55,7 @@ The priority of each item — as suggested by JS — is marked as follows:
     * e.g., A+ interaction vs. REPL vs. something else?
 * ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly.
 * ☀☀☀ Remove O1-specific hacks to the extent possible.
-* ☀☀☀ Experiment with Kotlin/Scala as an implementation language.
+* ☀☀☀ [Experiment with Kotlin/Scala as an implementation language.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/21)
 
 ### Improvements to Basic Functionality
 
