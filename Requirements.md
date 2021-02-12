@@ -72,7 +72,7 @@ The priority of each item — as suggested by JS — is marked as follows:
     * Force Build Module at submission? Prevent/alert about submissions of non-compiling code?
     * Notify student if their submission is identical to an earlier one?
     * Remind students to run their code before submitting if they haven’t? (Would require monitoring.)
-* (☀☀☀☀ More convenient authentication once it is supported by A+.)
+* (☀☀☀☀ More convenient authentication once it is supported by A+. [A+ LMS, #712](https://github.com/apluslms/a-plus/issues/712))
 
 
 ### UI Tweaks
