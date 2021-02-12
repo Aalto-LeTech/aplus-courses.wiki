@@ -39,7 +39,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 * ☀☀☀☀☀ [Enable courses other than O1 to use the plugin.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/18)
 
 
-### Versioning, Documentation, and Maintenance
+### [Versioning, Documentation, and Maintenance](https://github.com/Aalto-LeTech/intellij-plugin/milestone/22)
 
 * ☀☀☀☀ ~~List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426)~~
 * ☀☀☀☀☀ Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?
