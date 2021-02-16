@@ -7,6 +7,7 @@ A simple checklist of things to do when a person is resigning from the team ("re
 - [ ] remove a person from [intellij-plugin-letech](https://mail.aalto.fi/owa/#path=/options/distributiongroups)
 - [ ] consider changing passwords for test HAKA users (A+ users "testik...")
 - [ ] change the password for A+ Courses plugin site at JetBrains and redistribute the password
+- [ ]
 - [ ] move a person from the [list of team members](https://github.com/Aalto-LeTech/intellij-plugin#maintenance) to the [Credits](https://github.com/Aalto-LeTech/intellij-plugin#credits) part in README
 - [ ] remind course teachers to remove a person from courses in A+
 - [ ] remind course teachers to remove a person from the courses source code repositories in [version.aalto.fi](https://version.aalto.fi/) or elsewhere
