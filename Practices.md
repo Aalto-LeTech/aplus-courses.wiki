@@ -11,11 +11,11 @@
 - automated style checking
 - testing: unit testing, integrated manual testing
 - PR reviews
-- branching (no straight pushes to master), issue = branch
+- branching (no straight pushes to master), issue = branch = a PR (eventually)
 - commit messages and **issue referencing** 
 - deployment:
-  - test branch - is where the feature branches are getting merged into - deploys to the "test" plugin repo
-  - master branch = test branch + all three OS level manual testing & bugs - deploys to the JB plugin repo ("stable")
+  - add a GitHub release tag (on master branch) to deploy the plugin
+  - if you mark the release as a pre-release, then it will deploy to the test channel, but this isn't used at the moment
 - commenting the code
 
 ## Pull requests and code review
