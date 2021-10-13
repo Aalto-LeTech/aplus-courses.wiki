@@ -13,7 +13,7 @@ icon is for downloading submissions.
 
 Press the Select Student button to see the list of students. This list gets automatically updated every time you open IntelliJ, but if it's missing a student, you can manually refresh it.
 
-You can search the students' names and student IDs by typing. After typing the students name, press Enter on your keyboard or the OK button to select the student.
+You can search the students' names and student IDs by typing. After typing the student's name, press Enter on your keyboard or the OK button to select the student.
 
 If you want to see your own submissions again, don't select a student in the list and press OK.
 
