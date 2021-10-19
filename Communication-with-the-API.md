@@ -2,10 +2,7 @@
 This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are HTTP GET requests and are authenticated using the token provided by the user.
 
 # Pagination
-<to do>
-
-# Assistant mode
-<to do>
+Some requests are marked as paginated. This means that they don't return all the results at once - instead, they just return a limited number of results and provide a URL which may be accessed to fetch the next batch of results.
 
 # Endpoints
 
