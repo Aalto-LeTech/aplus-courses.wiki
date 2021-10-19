@@ -48,7 +48,7 @@ This endpoint is used to get information about a submission. This is invoked so 
 ## Endpoint: Get student list
 Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/{courseId}/students/` where `courseId` is an integer representing the course ID.  
 **Note: requires appropriate permissions set on the A+ side.**  
-**This endpoint is paginated.**
+**This endpoint is [paginated](https://github.com/Aalto-LeTech/aplus-courses/wiki/Communication-with-the-API#pagination).**
 
 This endpoint is used to get the list of students that are enrolled on a particular course. It is used exclusively in the plugin's Assistant Mode - the assistant can view the list and select any enrolled student. This allows the assistant to easily access the selected student's submissions.
 
