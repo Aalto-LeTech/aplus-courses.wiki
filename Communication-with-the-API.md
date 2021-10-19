@@ -1,6 +1,8 @@
 # Overview
 This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are authenticated using the token provided by the user.
 
+# Endpoints
+
 ## Endpoint: Get user instance
 Endpoint URI: `https://plus.cs.aalto.fi/api/v2/users/me/`
 
@@ -18,3 +20,20 @@ Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/{courseId}/exercises/` wh
 
 This endpoint is used to get the list of exercises in the course. Note that it doesn't contain the actual exercise details - it only has the chapter names, exercise names, submission count and some other metadata. This data is used to fill the Assignments view in the A+ Courses tool window.
 When a user expands some chapter, detailed data is fetched using other endpoints.
+
+## Endpoint: Get course points
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/197/points/{userId}/` where `userId` is **EITHER** the A+ user ID **OR** the string "me" which indicates the current user.
+
+This endpoint returns a list of exercises with all user's submission metadata included. This data is used to further populate the Assignments view - it provides information such as user's current points for each exercise, or the submission list.
+
+## Endpoint: Get exercise data
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/exercises/{exerciseId}/` where `exerciseId` is an integer representing the exercise ID.
+
+This endpoint is used to get detailed information about a single exercise. The plugin utilizes lazy loading of assignments, which means that the exercises (and submissions) are loaded only when the corresponding chapter is opened.
+The endpoints returns various information, but for the plugin the most important piece of data is the list of submittable files.
+
+## Endpoint: Get submission data
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/submissions/{submissionId}/` where `submissionId` is an integer representing the submission ID.
+
+This endpoint is used to get information about a submission. This is invoked so that when the user expands the tree item representing some exercise, they can view their own submissions.
+
