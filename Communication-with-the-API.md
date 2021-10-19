@@ -61,4 +61,4 @@ This endpoint is used when a user invokes the assignment submission dialog. Beca
 Endpoint URI: `https://plus.cs.aalto.fi/api/v2/exercises/{exerciseId}/submissions/submit/` where `exerciseId` is an integer representing the exercise ID.  
 **This is a POST request.**
 
-This endpoint is responsible for submitting exercises. 
+This endpoint is responsible for submitting exercises. It is sent after the user has confirmed the submission in the dialog. The endpoint returns the URL of this new submission, so that the plugin can periodically query this submission to provide real-time updates on its grading process.
