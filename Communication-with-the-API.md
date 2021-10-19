@@ -1,5 +1,5 @@
 # Overview
-This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are authenticated using the token provided by the user.
+This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are HTTP GET requests and are authenticated using the token provided by the user.
 
 # Pagination
 <to do>
@@ -52,4 +52,13 @@ Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/{courseId}/students/` whe
 
 This endpoint is used to get the list of students that are enrolled on a particular course. It is used exclusively in the plugin's Assistant Mode - the assistant can view the list and select any enrolled student. This allows the assistant to easily access the selected student's submissions.
 
-## Endpo
+## Endpoint: Get user's groups
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/{courseId}/mygroups/` where `courseId` is an integer representing the course ID.
+
+This endpoint is used when a user invokes the assignment submission dialog. Because some courses allow submitting exercises in groups (in addition to submitting alone), the plugin reaches out to this endpoint in order to fetch the list of the groups that the user is in. They can later choose the group in the submission dialog.
+
+## Endpoint: Send submission
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/exercises/{exerciseId}/submissions/submit/` where `exerciseId` is an integer representing the exercise ID.  
+**This is a POST request.**
+
+This endpoint is responsible for submitting exercises. 
