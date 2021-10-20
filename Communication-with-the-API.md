@@ -25,7 +25,7 @@ This endpoint is used to get the list of exercises in the course. Note that it d
 When a user expands some chapter, detailed data is fetched using other endpoints.
 
 ## Endpoint: Get course points
-Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/197/points/{userId}/` where `userId` is **EITHER** the A+ user ID **OR** the string "me" which indicates the current user.  
+Endpoint URI: `https://plus.cs.aalto.fi/api/v2/courses/{courseId}/points/{userId}/` where `courseId` is an integer representing the course ID, and `userId` is **EITHER** the A+ user ID **OR** the string "me" which indicates the current user.  
 **Note: to view other users' points, the calling user must have appropriate permissions.**
 
 This endpoint returns a list of exercises with all user's submission metadata included. This data is used to further populate the Assignments view - it provides information such as user's current points for each exercise, or the submission list.
