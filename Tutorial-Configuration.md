@@ -12,6 +12,9 @@ This is the general JSON structure which is appended at the end of the course co
       }
 ```
 # Specifying the different kinds of steps
+[1. Open a file](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#1-open-a-file)
+
+[2. Build a module](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#2-build-a-module)
 
 For every step, we specify which component will be highlighted in the field “component”. It can also be an array of more than one component.
 
@@ -217,15 +220,15 @@ Used to assign a value to an already declared variable.
 ## 11. Class Declaration
 ```json
 {
-  "instruction": "Now, fix Club's declaration!",
+  "instruction": "Now, fix Match’s declaration!",
   "component": "editor",
   "info": "Something is missing.",
   "action": "classDeclScala",
   "actionArguments": {
-    "className": "Club",
+    "className": "Match",
     "classArguments": [
-      "val name:String",
-      "val stadium:String"
+      "val home:String",
+      "val away:String"
     ],
     "classHierarchy": "",
     "traitHierarchy": [],
@@ -238,7 +241,7 @@ Used to assign a value to an already declared variable.
       "",
       ""
     ],
-    "filePath": "Football1/o1/football1/Club.scala"
+    "filePath": "Football1/o1/football1/Match.scala"
   }
 }
 ```
@@ -257,3 +260,72 @@ Used to assign a value to an already declared variable.
 “modifiers”: an array where each value corresponds to each of the arguments specified previously, used to define the modifiers of each argument. 
 
 “annotations”: an array where each value corresponds to each of the arguments specified previously, used to define the annotations of each argument.
+## 12. Function Definition
+```json
+{
+  "instruction": "Now, fix the totalGoals method's definition!",
+  "component": "editor",
+  "info": "You can still see your project's files here.",
+  "action": "functionDefinition",
+  "actionArguments": {
+    "methodName": "totalGoals",
+    "methodArguments": [],
+    "methodBody": [
+      "{",
+      "this.homeGoals",
+      "+",
+      "this.awayGoals",
+      "}"
+    ],
+    "typeParamClause": "",
+    "filePath": "/Football1/o1/football1/Match.scala",
+    "checkEquals": "true"
+  }
+}
+```
+“filePath”: the file that should be edited to contain the function
+
+“methodName”: the name of the method
+
+“methodArguments”: an array that includes the arguments of the method.
+
+“methodBody”: the contents of the method. To be specified by a developer according to how the PSI interprets the code.
+
+“typeParamClause”: possible type parameters
+
+“checkEquals”: set to true if the existence of an “=” sign between the function’s signature and body is necessary.
+
+## 13. Method Call
+```json
+{
+  "instruction": "Now, fix the println method call at MatchTest.scala!",
+  "component": "editor",
+  "info": "Hint: you should call clubs' methods",
+  "action": "methodCall",
+  "actionArguments": {
+    "filePath": "Football1/o1/football1/MatchTest.scala",
+    "methodName": "println",
+    "argsList": [
+      "match1.goalDifference"
+    ]
+  }
+}
+```
+“filePath”: the file that should be edited to contain the method call
+
+“methodName”: the name of the method to be called
+
+“argsList”: an array with the arguments that should be passed to the method
+## 14. Closing a running application
+```json
+{
+  "instruction": "Now, stop PongApp",
+  "component": "projectTree",
+  "info": "You can still see your project's files here.",
+  "action": "stop",
+  "actionArguments": {
+    "appName": "PongApp"
+  }
+}
+```
+“appName”: the name of the application to be stopped
