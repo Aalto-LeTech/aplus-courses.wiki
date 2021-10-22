@@ -12,33 +12,33 @@ This is the general JSON structure which is appended at the end of the course co
       }
 ```
 # Specifying the different kinds of steps
-[1. Open a file](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#1-open-a-file)
+[1. Open a file](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#1-open-a-file)
 
-[2. Build a module](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#2-build-a-module)
+[2. Build a module](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#2-build-a-module)
 
-[3. Comment out a line of code](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#3-comment-out-a-line-of-code)
+[3. Comment out a line of code](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#3-comment-out-a-line-of-code)
 
-[4. Run a program](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#4-run-a-program)
+[4. Run a program](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#4-run-a-program)
 
-[5. Free-range task](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#5-free-range-task)
+[5. Free-range task](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#5-free-range-task)
 
-[6. Open REPL](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#6-open-repl)
+[6. Open REPL](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#6-open-repl)
 
-[7. REPL input](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#7-repl-input)
+[7. REPL input](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#7-repl-input)
 
-[8. REPL input with includes check](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#8-repl-input-with-includes-check)
+[8. REPL input with includes check](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#8-repl-input-with-includes-check)
 
-[9. Variable declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#9-variable-declaration)
+[9. Variable declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#9-variable-declaration)
 
-[10. Assign statement](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#10-assign-statement)
+[10. Assign statement](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#10-assign-statement)
 
-[11. Class declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#11-class-declaration)
+[11. Class declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#11-class-declaration)
 
-[12. Function definition](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#12-function-definition)
+[12. Function definition](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#12-function-definition)
 
-[13. Method call](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#13-method-call)
+[13. Method call](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#13-method-call)
 
-[14. Close a running application](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#14-close-a-running-application)
+[14. Close a running application](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#14-close-a-running-application)
 
 For every step, we specify which component will be highlighted in the field “component”. It can also be an array of more than one component.
 
