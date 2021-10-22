@@ -16,6 +16,30 @@ This is the general JSON structure which is appended at the end of the course co
 
 [2. Build a module](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#2-build-a-module)
 
+[3. Comment out a line of code](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#3-comment-out-a-line-of-code)
+
+[4. Run a program](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#4-run-a-program)
+
+[5. Free-range task](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#5-free-range-task)
+
+[6. Open REPL](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#6-open-repl)
+
+[7. REPL input](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#7-repl-input)
+
+[8. REPL input with includes check](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#8-repl-input-with-includes-check)
+
+[9. Variable declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#9-variable-declaration)
+
+[10. Assign statement](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#10-assign-statement)
+
+[11. Class declaration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#11-class-declaration)
+
+[12. Function definition](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#12-function-definition)
+
+[13. Method call](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#13-method-call)
+
+[14. Close a running application](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration/_edit#14-close-a-running-application)
+
 For every step, we specify which component will be highlighted in the field “component”. It can also be an array of more than one component.
 
 The fields “instruction” and “info” are the title and subtitle of each Task, providing directions as to what the student needs to do for the Task. 
@@ -164,7 +188,7 @@ The “module” field specifies which module the REPL will be opened for.
 “inputs”: An array of the tokens at least one of which needs to be included in the REPL command given by the student.
 
 “output”: This text should be contained in the REPL’s output.
-## 9. Variable Declaration
+## 9. Variable declaration
 ```json
 {
   "instruction": "Now, change the value assigned to BallRadius!",
@@ -188,7 +212,7 @@ The “module” field specifies which module the REPL will be opened for.
 “variableType”: whether the variable should be var or val
 
 “valueTokens”: the lexical tokens that describe the value that should be assigned to the variable (without the equals sign)
-## 10. Assign Statement
+## 10. Assign statement
 ```json
 {
   "instruction": "Now fix the title at CategoryDisplayWin.scala!",
@@ -217,7 +241,7 @@ Used to assign a value to an already declared variable.
 “variableName”: the name of the variable
 
 “valueTokens”: the lexical tokens that describe the value that should be assigned to the variable (without the equals sign)
-## 11. Class Declaration
+## 11. Class declaration
 ```json
 {
   "instruction": "Now, fix Match’s declaration!",
@@ -260,7 +284,7 @@ Used to assign a value to an already declared variable.
 “modifiers”: an array where each value corresponds to each of the arguments specified previously, used to define the modifiers of each argument. 
 
 “annotations”: an array where each value corresponds to each of the arguments specified previously, used to define the annotations of each argument.
-## 12. Function Definition
+## 12. Function definition
 ```json
 {
   "instruction": "Now, fix the totalGoals method's definition!",
@@ -295,7 +319,7 @@ Used to assign a value to an already declared variable.
 
 “checkEquals”: set to true if the existence of an “=” sign between the function’s signature and body is necessary.
 
-## 13. Method Call
+## 13. Method call
 ```json
 {
   "instruction": "Now, fix the println method call at MatchTest.scala!",
@@ -316,7 +340,7 @@ Used to assign a value to an already declared variable.
 “methodName”: the name of the method to be called
 
 “argsList”: an array with the arguments that should be passed to the method
-## 14. Closing a running application
+## 14. Close a running application
 ```json
 {
   "instruction": "Now, stop PongApp",
