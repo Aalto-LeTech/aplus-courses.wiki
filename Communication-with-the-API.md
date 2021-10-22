@@ -1,5 +1,5 @@
 # Overview
-This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are HTTP GET requests and are authenticated using the token provided by the user.
+This page lists all A+ API endpoints that are accessed by the plugin. Unless otherwise specified, all calls to A+ API are HTTP GET requests and are authenticated using the token provided by the user. The plugin expects all requests to succeed (200 OK) - error codes are always some kind of failure (perhaps an invalid token, perhaps the user is not enrolled in the course or the server might be experiencing issues)
 
 # Pagination
 Some requests are marked as paginated. This means that they don't return all the results at once - instead, they just return a limited number of results and provide a URL which may be accessed to fetch the next batch of results.
