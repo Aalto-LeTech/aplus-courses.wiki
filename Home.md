@@ -14,3 +14,5 @@
 * [Assistant Mode](https://github.com/Aalto-LeTech/aplus-courses/wiki/Assistant-Mode)
 
 * [Communication with the API](https://github.com/Aalto-LeTech/aplus-courses/wiki/Communication-with-the-API)
+
+* [Course configuration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Course-configuration)
