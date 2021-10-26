@@ -108,6 +108,9 @@ The field “action” has specific unique values that are used by the plugin in
   }
 }
 ```
+"actionNames": the accepted names of the triggered IntelliJ actions.
+
+"filePath": the name of the application to be run (more specifically the file through which it is initiated).
 ## 5. Free-range task
 ```json
 {
@@ -155,14 +158,14 @@ The “module” field specifies which module the REPL will be opened for.
   "action": "replInput",
   "actionArguments": {
     "module": "GoodStuff",
-    "input": "11",
+    "input": "1+1",
     "output": "Int = 2"
   }
 }
 ```
-“input”: //ask Jaakko why the + in not included 
+“input”: the command to be given by the user.
 
-“output”: the output to be displayed by the REPL console
+“output”: the output to be displayed by the REPL console.
 
 The “module” field specifies which module the REPL will be opened for.
 ## 8. REPL input with includes check
