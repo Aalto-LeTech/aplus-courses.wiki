@@ -90,6 +90,7 @@ The field “action” has specific unique values that are used by the plugin in
 }
 ```
 “filePath”: the file that should be edited
+
 “text”: the text that the commented-out line should have.
 
 ## 4. Run a program
