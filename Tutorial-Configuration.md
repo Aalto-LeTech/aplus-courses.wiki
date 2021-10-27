@@ -3,13 +3,13 @@
 This is the general JSON structure which is appended at the end of the course configuration json:
 
 ```json
- "tutorials": {
-          "24496": { //the assignment’s id
-      	  "tasks": [ 
-		//the steps of the Tutorial
-	  ]
-          }
-      }
+"tutorials": {
+    "24496": { //the assignment’s id
+      "tasks": [
+        //the steps of the Tutorial
+      ]
+    }
+  }        
 ```
 # Specifying the different kinds of steps
 [1. Open a file](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#1-open-a-file)
@@ -45,6 +45,8 @@ For every step, we specify which component will be highlighted in the field “c
 The fields “instruction” and “info” are the title and subtitle of each Task, providing directions as to what the student needs to do for the Task. 
 
 The field “action” has specific unique values that are used by the plugin in order to know what kind of Task this is and handle it accordingly.
+
+The field "assertClosed" can be used to make sure that a component is closed before the beginning of a Task (an example is given in [category 6](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration#6-open-repl))
 
 ## 1. Open a file
       
