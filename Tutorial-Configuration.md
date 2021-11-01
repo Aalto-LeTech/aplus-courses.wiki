@@ -56,6 +56,7 @@ The field "assertClosed" can be used to make sure that a component is closed bef
   "component": "projectTree",			
   "info": "Hint: there is a typo in the name",
   "action": "openEditor",
+  "assertClosed": ["editor"],  
   "actionArguments": {
     "<mark>filePath</mark>": "Football1/o1/football1/Match.scala"
   }
