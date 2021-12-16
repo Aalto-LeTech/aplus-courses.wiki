@@ -1,2 +1,0 @@
-* **a sos-button for students** with limited uses (like 3) - takes a snapshot of certain module, sends it over to the server and summons next available TA by-passing the normal queue
-* **open from the A+** (google extension or using JB toolbox protocol) - allows to open an assignment (module) straight in the IDE
