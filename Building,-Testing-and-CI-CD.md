@@ -1,6 +1,6 @@
 # Building and Running The Plugin
 
-Gradle is used for building the plugin. If you want to generate a .zip file containing the plugin, run the `buildPlugin` Gradle task. It is generated to `build/distributions/ The easiest way to run the tasks is through the IntelliJ Gradle plugin. You can also use the `gradlew` executable.
+Gradle is used for building the plugin. If you want to generate a .zip file containing the plugin, run the `buildPlugin` Gradle task. It is generated to `build/distributions/` The easiest way to run the tasks is through the IntelliJ Gradle plugin. You can also use the `gradlew` executable.
 
 The fastest way to run the plugin for manual testing is the `runIde` task. You can also manually install the generated .zip file in the settings of IntelliJ.
 
