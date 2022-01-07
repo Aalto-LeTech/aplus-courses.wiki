@@ -11,6 +11,8 @@
 
 * [Assistant Mode](https://github.com/Aalto-LeTech/aplus-courses/wiki/Assistant-Mode)
 
+* [Building, Testing, and CI/CD](https://github.com/Aalto-LeTech/aplus-courses/wiki/Building,-Testing-and-CI-CD)
+
 * [Communication with the API](https://github.com/Aalto-LeTech/aplus-courses/wiki/Communication-with-the-API)
 
 * [Course Configuration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Course-Configuration)
