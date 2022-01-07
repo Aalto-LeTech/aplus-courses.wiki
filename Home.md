@@ -13,4 +13,6 @@
 
 * [Communication with the API](https://github.com/Aalto-LeTech/aplus-courses/wiki/Communication-with-the-API)
 
-* [Course configuration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Course-configuration)
+* [Course Configuration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Course-Configuration)
+
+* [Tutorial Configuration](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Configuration)
