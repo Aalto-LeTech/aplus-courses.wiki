@@ -29,3 +29,8 @@ An update to IntelliJ usually warrants releasing a new version of A+ Courses. Th
 To avoid introducing code that breaks when IntelliJ updates, methods and classes marked as internal or deprecated should not be used.
 
 Tutorials (IDE activities) should also be manually and extensively tested with emphasis on presenters. This is because presenters might take advantage of IntelliJ's implementation details (component class names, layout tree etc.) and these can change between versions.
+
+# IntelliJ IDEA EAP
+[Early Access Program](https://www.jetbrains.com/resources/eap/) is IntelliJ's system of pre-release IDE versions. Before a major update, IntelliJ might release such an EAP version for plugin developers. This can be leveraged to test compatibility before a newer IntelliJ version is released to the public.
+
+In order to use EAP versions directly through Gradle's runIde task, one should locate the `updateSinceUntilBuild = false` line inside `build.gradle` and delete it. Removing this line will cause Gradle to always assume the latest possible IntelliJ version. This, however, might not always be desirable during development (random updates are confusing) - therefore that variable should be `false` in production.
