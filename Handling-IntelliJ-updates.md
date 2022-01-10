@@ -1,5 +1,5 @@
 # Overview
-When JetBrains release an update to IntelliJ IDEA, it is possible that the plugin stops working. This almost never happens in case of build (silent) updates, however when an update changes the major or minor version (e.g. 2020.3 -> 2021.1 or 2021.1 -> 2021.2), then it is probable that the plugin will outright refuse to even install.
+When JetBrains release an update to IntelliJ IDEA, it is possible that the plugin stops working. This almost never happens in case of minor (silent) updates, however when an update changes the major version (e.g. 2020.3 -> 2021.1 or 2021.1 -> 2021.2), then it is probable that the plugin will outright refuse to even install.
 
 # What to do
 ## Updating IntelliJ SDK
