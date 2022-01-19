@@ -89,9 +89,9 @@ _Store the course config file, and in the containing folder open cmd and type th
 
 ### 17. The editor with MatchTest open is highlighted. The build window on the bottom is highlighted as well. The user is prompted to observe the output in relation to the file, and signal when they are done by clicking the ‘I’m done!’ button on the pop-up window. The counter now displays 3/3.
 
-### 18. The user clicks on the counter. Then, from the drop-down menu, clicks on “Step 1”. The result should be the same as described in step 5.
+### 18. The user clicks on the counter. Then, from the drop-down menu, clicks on “Step 1”. The result should be the same as described in [step 5](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Testing#5-the-task-requires-the-student-to-open-matchtestscala-the-project-tree-is-highlighted-the-counter-says-13).
 
-### 19. Then, the user clicks again on the counter and this time selects “Step 3”. The IDE should be as described in [Step 17](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Testing#17-the-editor-with-matchtest-open-is-highlighted-the-build-window-on-the-bottom-is-highlighted-as-well-the-user-is-prompted-to-observe-the-output-in-relation-to-the-file-and-signal-when-they-are-done-by-clicking-the-im-done-button-on-the-pop-up-window-the-counter-now-displays-33).
+### 19. Then, the user clicks again on the counter and this time selects “Step 3”. The IDE should be as described in [step 17](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Testing#17-the-editor-with-matchtest-open-is-highlighted-the-build-window-on-the-bottom-is-highlighted-as-well-the-user-is-prompted-to-observe-the-output-in-relation-to-the-file-and-signal-when-they-are-done-by-clicking-the-im-done-button-on-the-pop-up-window-the-counter-now-displays-33).
 
 ### 20. The user clicks on the “I’m done!” button.
 
