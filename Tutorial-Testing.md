@@ -1,5 +1,50 @@
 # Manually Testing Tutorials
-_In order to test the activities, a custom course configuration will be used._ 
+_In order to test the activities, a custom course configuration will be used with the following Tutorial:_
+
+```json
+"tasks": [
+  {
+    "instruction": "Now, open MatchTest.scala!",
+    "component": "projectTree",
+    "info": "Hint: there is a typo in the name",
+    "action": "openEditor",
+    "assertClosed": [
+      "editor"
+    ],
+    "actionArguments": {
+      "filePath": "Football1/o1/football1/MatchTest.scala"
+    }
+  },
+  {
+    "instruction": "Now, run MatchTest",
+    "component": [
+      "projectTree"
+    ],
+    "info": "You can still see your project's files here.",
+    "action": "run",
+    "actionArguments": {
+      "actionNames": [
+        "Run 'MatchTest'"
+      ],
+      "filePath": "MatchTest"
+    }
+  },
+  {
+    "instruction": "Now, observe MatchTest's output.",
+    "component": [
+      "build",
+      "editor"
+    ],
+    "freeRange": true,
+    "info": "You can click to this button when you are done with this step.",
+    "action": "null",
+    "actionArguments": {
+      "filePath": "Football1/o1/football1/MatchTest.scala"
+    }
+  }
+]
+```
+_Store the course config file, and in the containing folder open cmd and type the command `python3 -m http.server 8000` to start a server._
 
 ### 1. Create a new IntelliJ project with the A+ courses plugin.
 
@@ -46,7 +91,7 @@ _In order to test the activities, a custom course configuration will be used._
 
 ### 18. The user clicks on the counter. Then, from the drop-down menu, clicks on “Step 1”. The result should be the same as described in step 5.
 
-### 19. Then, the user clicks again on the counter and this time selects “Step 3”. The IDE should be as described in Step 17.
+### 19. Then, the user clicks again on the counter and this time selects “Step 3”. The IDE should be as described in [Step 17](https://github.com/Aalto-LeTech/aplus-courses/wiki/Tutorial-Testing#17-the-editor-with-matchtest-open-is-highlighted-the-build-window-on-the-bottom-is-highlighted-as-well-the-user-is-prompted-to-observe-the-output-in-relation-to-the-file-and-signal-when-they-are-done-by-clicking-the-im-done-button-on-the-pop-up-window-the-counter-now-displays-33).
 
 ### 20. The user clicks on the “I’m done!” button.
 
