@@ -20,10 +20,10 @@
 
 
 
-## ONGOING THINGS IN 2021: SCALA 3
+## ONGOING THINGS IN 2022: SCALA 3
 * Keep an eye on Scala 3 developments.
 * Keep an eye on IJ developments wrt Scala 3.
-* The plan is to make a decision during the first third of 2021 about whether O1 2021 is going to be in Scala 3. Tool support is a big part of that decision.
+* The plan is to make a decision during the first third of 2022 about whether O1 2022 is going to be in Scala 3. Tool support is a big part of that decision.
 
 
 
