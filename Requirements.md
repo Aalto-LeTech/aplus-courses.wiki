@@ -42,95 +42,95 @@ The priority of each item — as suggested by JS — is marked as follows:
 ### [Versioning, Documentation, and Maintenance](https://github.com/Aalto-LeTech/intellij-plugin/milestone/22)
 
 * ☀☀☀☀ List pros/cons of year-based version numbers; make decision. [#462](https://github.com/Aalto-LeTech/intellij-plugin/issues/426) ✅
-* ☀☀☀☀☀ [Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?](https://github.com/Aalto-LeTech/intellij-plugin/issues/529)
-* ☀☀☀☀☀ [Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.](https://github.com/Aalto-LeTech/intellij-plugin/issues/530)
-* ☀☀☀☀(☀) Check whether everything works with Scala 3 (once possible).
+* ☀☀☀☀☀ [Create and document a process for dealing with IntelliJ version updates (incl. Scala plugin). What steps should be taken each time that happens?](https://github.com/Aalto-LeTech/intellij-plugin/issues/529) ✅
+* ☀☀☀☀☀ [Make overall plan for where we want to be wrt documentation at the end of 2021 and act accordingly.](https://github.com/Aalto-LeTech/intellij-plugin/issues/530) ✅ 
+* ☀☀☀☀☀ Check whether everything works with Scala 3. [#820](https://github.com/Aalto-LeTech/aplus-courses/issues/820)
     * (This is important to do in any case, but especially if O1 switches to Scala 3 already in 2021.)
-* ☀☀☀☀ Document the plugin’s behavior in cases where plugin version incompatible with course config and/or IntelliJ version. What improvements are needed/realistic? [#147](https://github.com/Aalto-LeTech/intellij-plugin/issues/147)
+* ☀☀☀☀ Document the plugin’s behavior in cases where plugin version incompatible with course config and/or IntelliJ version. What improvements are needed/realistic? [#147](https://github.com/Aalto-LeTech/intellij-plugin/issues/147) ✅ 
 
 
 ### Code Quality
 
 * ☀☀☀☀ Consider whether splitting the plugin makes sense [#484](https://github.com/Aalto-LeTech/intellij-plugin/issues/484)
     * e.g., A+ interaction vs. REPL vs. something else?
-* ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly. [#531](https://github.com/Aalto-LeTech/intellij-plugin/issues/531)
-* ☀☀☀ Remove O1-specific hacks to the extent possible.
-* ☀☀☀ [Experiment with Kotlin/Scala as an implementation language.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/21)
+* ☀☀☀☀ Consider what other refactoring the team would like to do and prioritize accordingly. [#531](https://github.com/Aalto-LeTech/intellij-plugin/issues/531) ✅ 
+* ☀☀☀ Remove O1-specific hacks to the extent possible. [#801](https://github.com/Aalto-LeTech/aplus-courses/issues/801)
+* ☀☀☀ [Experiment with Kotlin/Scala as an implementation language.](https://github.com/Aalto-LeTech/intellij-plugin/milestone/21) ✅ 
 
 ### Improvements to Basic Functionality
 
-* ☀☀☀ Improved module updates: safer updating without destroying students' work and/or possibility to mark an update as "minor" so that people who have modified their copy of the module do not get an update notification [#534](https://github.com/Aalto-LeTech/intellij-plugin/issues/534)
-* ☀☀☀ Support (teacher-customizable) messages when making submissions. [#535](https://github.com/Aalto-LeTech/intellij-plugin/issues/535) E.g., 
+* ☀☀☀ Improved module updates: safer updating without destroying students' work and/or possibility to mark an update as "minor" so that people who have modified their copy of the module do not get an update notification [#534](https://github.com/Aalto-LeTech/intellij-plugin/issues/534) ✅ 
+* ☀☀☀ Support (teacher-customizable) messages when making submissions. [#535](https://github.com/Aalto-LeTech/intellij-plugin/issues/535) ✅  E.g., 
     * message pops up when first about to spend a submission;
     * another message for when remaining submissions are low; and
     * still another message for the final submission.
     * Definitely with "don't show this again".
-* ☀☀ Language variants of modules
+* ☀☀ Language variants of modules [#825](https://github.com/Aalto-LeTech/aplus-courses/issues/825)
     * Course config can mark modules as being different language-variants (e.g., Finnish and English) of each other. 
     * This is reflected in the UI somehow (perhaps by graying out and textually marking any other variants of module that the user has already downloaded).
-* ☀☀ Consider how to reduce "doomed" submissions:
+* ☀☀ Consider how to reduce "doomed" submissions: [#826](https://github.com/Aalto-LeTech/aplus-courses/issues/826)
     * Force Build Module at submission? Prevent/alert about submissions of non-compiling code?
     * Notify student if their submission is identical to an earlier one?
     * Remind students to run their code before submitting if they haven’t? (Would require monitoring.)
-* (☀☀☀☀ More convenient authentication once it is supported by [A+ LMS, #712;](https://github.com/apluslms/a-plus/issues/712) [own scope #532](https://github.com/Aalto-LeTech/intellij-plugin/issues/532)
+* (☀☀☀☀ More convenient authentication once it is supported by [A+ LMS, #712;](https://github.com/apluslms/a-plus/issues/712) [own scope #532](https://github.com/Aalto-LeTech/intellij-plugin/issues/532) 
 )
 
 
 ### UI Tweaks
 
 * ☀☀ Add context menu on assignments (with “Submit”, at least) [#248](https://github.com/Aalto-LeTech/intellij-plugin/issues/248) ✅
-* ☀☀ In A+ menu, add an option to show/hide the A+ Courses tool window?
+* ☀☀ In A+ menu, add an option to show/hide the A+ Courses tool window? [#827](https://github.com/Aalto-LeTech/aplus-courses/issues/827)
     * Yes, this essentially duplicates *View → Tool Windows → A+ Courses*.
 * ☀☀ Replace "Nothing to show" (which shows up for a while during loading) with something more informative. [#273](https://github.com/Aalto-LeTech/intellij-plugin/issues/273) ✅
-* ☀☀ If a module is externally deleted, the Modules panel now shows "Error". Should show a clearer message. [#402](https://github.com/Aalto-LeTech/intellij-plugin/issues/402)
-* ☀☀ Unfold assignments list by default? (when initially loaded)
+* ☀☀ If a module is externally deleted, the Modules panel now shows "Error". Should show a clearer message. [#402](https://github.com/Aalto-LeTech/intellij-plugin/issues/402) ✅
+* ☀☀ Unfold assignments list by default? (when initially loaded) [won't fix]
 * ☀☀ Add context menu on submissions (for viewing feedback? refreshing?) [#248](https://github.com/Aalto-LeTech/intellij-plugin/issues/248) ✅
-* ☀☀ Add "run previous" (Ctrl+Shift+F10) in the Run menu.
+* ☀☀ Add "run previous" (Ctrl+Shift+F10) in the Run menu. ✅
 * ☀☀ Open (HTML) in Default Browser could take fewer clicks. 
     * Tweak menu for HTML files? 
-    * Perhaps even add “Open docs” in the context menu of modules that have `doc/index.html`?
-* ☀☀ Remove Ant tab on the right (or remind JS where to do this in settings, if already possible)
-* ☀☀ Prevent submissions of same assignment with different group than before. (Disable option.)
+    * Perhaps even add “Open docs” in the context menu of modules that have `doc/index.html`? [#828](https://github.com/Aalto-LeTech/aplus-courses/issues/828)
+* ☀☀ Remove Ant tab on the right (or remind JS where to do this in settings, if already possible) ✅
+* ☀☀ Prevent submissions of same assignment with different group than before. (Disable option.) [#829](https://github.com/Aalto-LeTech/aplus-courses/issues/829)
 
 
 ### Assessable Within-IDE Activities
 
 (This is a major new feature. It would be great to have; however, it is unclear at this point how complicated its implementation would be.)
 
-* ☀☀☀☀ Enable support for "tutorial-like" activities within the IDE: [#501](https://github.com/Aalto-LeTech/intellij-plugin/issues/501)
+* ☀☀☀☀ Enable support for "tutorial-like" activities within the IDE: [#501](https://github.com/Aalto-LeTech/intellij-plugin/issues/501) ✅
     * The assignment has a goal (e.g., "find the file and line of code where X is defined", "try method X in the REPL", "try method X in the REPL on various inputs and then answer this multiple-choice question about it", "start the debugger and step until line X", etc. etc.)
         * The goal can be IDE-related and/or programming-content-related.
     * While the assignment is "active", the plugin tracks whether the student has completed it. Once they have, the student automatically scores points in A+. 
-    * Ideally, hints and/or feedback on failed attempts could be provided, as configured by the teacher.
+    * Ideally, hints and/or feedback on failed attempts could be provided, as configured by the teacher. 
 
 
 ### Teacher Features and Discussions about Student Code
 
 * Easier teacher access to student/model code. Ideas:
-    * ☀☀☀☀ Trivially fetch model solution into IJ project as a new module.
-    * ☀☀☀☀ Trivially fetch a student’s submitted solution into IJ project as a new module.
+    * ☀☀☀☀ Trivially fetch model solution into IJ project as a new module. [Jaakko please add link!]
+    * ☀☀☀☀ Trivially fetch a student’s submitted solution into IJ project as a new module. ✅
         * Note that this means taking the given skeleton module and copying the student’s code onto it!
         * The teacher should be able to specify which student’s solution they want.
           In an ideal world, this could be done via a shareable URL.
     * ☀☀☀ Trivially fetch student’s code from Code Vault into a new module. [#536](https://github.com/Aalto-LeTech/intellij-plugin/issues/536)
         * Copy onto skeleton module? Is this viable in practice?
-* ☀☀☀ Push course news into IJ. [#537](https://github.com/Aalto-LeTech/intellij-plugin/issues/537)
+* ☀☀☀ Push course news into IJ. [#537](https://github.com/Aalto-LeTech/intellij-plugin/issues/537) ✅ 
 * ☀☀ Brainstorm how we might integrate with Piazza / some other discussion forum
 * ☀ Brainstorm how we might support peer reviews of student code.
     * Cf. what the TMC plugin for NetBeans does.
 * ☀ Consider: Zip a module as a *project* that contains only that module and its dependencies?
     * Would this help assistants' work on grading? 
     * Perhaps not needed if some of the other ideas in this list are implemented instead.
-* Brainstorm how we might support remote pair-programming as a teaching/learning method.
+* Brainstorm how we might support remote pair-programming as a teaching/learning method. 
 * Brainstorm how we might support lab sessions.
     * E.g., Lab Queue notifications into IDE? Integration with Zoom or similar?
 
 
 ### Improvements to the REPL
 
-* ☀☀☀ Add an “Relaunch REPL and run all of the previous session’s commands” button.
+* ☀☀☀ Add an “Relaunch REPL and run all of the previous session’s commands” button. [#821](https://github.com/Aalto-LeTech/aplus-courses/issues/821)
     * Basically the same feature that Eclipse’s Scala IDE (R.I.P.) has.
-* ☀☀☀ Warn the student if they’re using the REPL on a module whose code has changed.
+* ☀☀☀ Warn the student if they’re using the REPL on a module whose code has changed. [#822](https://github.com/Aalto-LeTech/aplus-courses/issues/822)
 * ☀☀☀ (Major effort:) A REPL that explains what it does: beginner-friendly textual descriptions of what happens during expression evaluation.
     * Idea illustrated here: https://docs.google.com/document/d/1y0FM5128EKXmtGD4Hus1kUaqfN1iMcz4QPCX6NfvDqk/edit?usp=sharing    
 * ☀☀ A REPL that supports graphics literals (cf. DrRacket)
@@ -139,7 +139,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Ebook Integration
 
-* ☀☀☀ Links to chapters/assignments from the IDE.
+* ☀☀☀ Links to chapters/assignments from the IDE. ✅ 
 * ☀☀☀ Links from keywords and library methods (and error messages?) to the ebook sections that explain them?
 * “Give me all the modules I need for Week W (or Chapter C)”
 * (☀☀☀☀ If displaying ebook pages within IJ ever looks realistic, brainstorm what we can do with that. We’d need a fully functioning browser in the IDE, though. Or the IDE in a fully functioning browser. [#245](https://github.com/Aalto-LeTech/intellij-plugin/issues/245))
@@ -147,7 +147,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 
 ### Miscellaneous ideas that didn’t end up in the other lists
 
-* ☀☀☀ New code style warnings. 
+* ☀☀☀ New code style warnings. [#824](https://github.com/Aalto-LeTech/aplus-courses/issues/824)
     * E.g., “don’t use `Option.get`”, “don’t omit `this`”, etc.
     * Customizable by course at least. And perhaps also by module!
 * ☀ Single-click installation of IntelliJ IDEA, the Scala plugin, and the A+ plugin
