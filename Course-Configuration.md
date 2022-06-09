@@ -48,6 +48,14 @@ URLs for some resources the plugin uses:
     }
 ```
 
+## vmOptions
+A map of options for the JVM.
+```json
+    "vmOptions": {
+        "file.encoding": "UTF-8"
+    },
+```
+
 ## autoInstall
 An array of the modules that get installed automatically when the project gets turned into an A+ project.
 ```json
@@ -120,6 +128,9 @@ More information [here]().
         "ideSettings": "https://grader.cs.aalto.fi/static/O1_2021/projects/o1_2021_ij_settings.zip",
         "ideSettingsMac": "https://grader.cs.aalto.fi/static/O1_2021/projects/o1_2021_ij_mac_settings.zip",
         "projectSettings": "https://grader.cs.aalto.fi/static/O1_2021/projects/o1_2021_project_settings.zip"
+    },
+    "vmOptions": {
+        "file.encoding": "UTF-8"
     },
     "autoInstall": [
         "O1Library"
