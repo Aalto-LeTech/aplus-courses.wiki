@@ -133,6 +133,7 @@ The priority of each item — as suggested by JS — is marked as follows:
 * ☀☀☀ Warn the student if they’re using the REPL on a module whose code has changed. [#822](https://github.com/Aalto-LeTech/aplus-courses/issues/822)
 * ☀☀☀ (Major effort:) A REPL that explains what it does: beginner-friendly textual descriptions of what happens during expression evaluation.
     * Idea illustrated here: https://docs.google.com/document/d/1y0FM5128EKXmtGD4Hus1kUaqfN1iMcz4QPCX6NfvDqk/edit?usp=sharing    
+* ☀☀ Enable the convenient generation of main functions from a REPL session.
 * ☀☀ A REPL that supports graphics literals (cf. DrRacket)
 * ☀ (Major effort:) Integration of program visualizations (similar to those in O1's materials) into the IDE: visualizing students' own code (from files, and/or in the REPL)
 
