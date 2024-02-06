@@ -111,8 +111,6 @@ Information, about which module each assignment uses. The assignment ID is used 
     }
 }
 ```
-## tutorials
-More information [here]().
 
 # Example course config
 ```json
@@ -181,22 +179,6 @@ More information [here]().
         "31427": {
             "en": "Ave",
             "fi": "Ave"
-        }
-    },
-    "tutorials": {
-        "36321": {
-            "tasks": [
-               {  
-	      	"instruction": "Now, run GoodStuff",
-		  "component": "projectTree",
-		  "info": "You can still see your project's files here.",
-		  "action": "run",
-		  "actionArguments": {
-		    "actionNames": ["Run"],
-		    "filePath": "GoodStuff"
-		  }
-		}
-            ]
         }
     }
 }
